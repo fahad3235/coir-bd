@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f2e7;color:#2b2118;line-height:1.55}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem;background:linear-gradient(135deg,#5b3a1e,#8a5a2b);color:#fff8ec}
+header h1{margin:0;font-size:1.9rem}header p{margin:.2rem 0 0;opacity:.92}
+button{background:#8a5a2b;color:#fff;border:0;border-radius:.6rem;padding:.55rem 1rem;cursor:pointer;font:inherit}
+button:hover{background:#6f4620}#langBtn{background:#fff8ec;color:#5b3a1e;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:.7rem 1rem;background:#efe3cd;position:sticky;top:0}
+nav button{background:#fff8ec;color:#5b3a1e;border:1px solid #d8c39a}nav button[aria-selected="true"]{background:#5b3a1e;color:#fff}
+main{max-width:1080px;margin:0 auto;padding:1rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.card{background:#fffdf7;border:1px solid #e3d3ae;border-radius:1rem;padding:1rem;margin-bottom:1rem;box-shadow:0 2px 8px rgba(91,58,30,.08)}
+.card h2,.card h3{margin-top:0;color:#5b3a1e}.src{font-size:.82rem;color:#7a6a52}.cat{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#8a5a2b;font-weight:700}
+.controls{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+input,select,textarea{font:inherit;padding:.5rem;border:1px solid #cbb586;border-radius:.5rem;background:#fff;width:100%}
+.controls input{flex:2;min-width:180px}.controls select{flex:1;min-width:140px}
+label{display:block;margin:.6rem 0}label span{display:block;font-weight:600;margin-bottom:.25rem}
+.err{color:#b3261e;min-height:1.2em;font-weight:600}.fav{background:#efe3cd;color:#5b3a1e}.fav.on{background:#5b3a1e;color:#fff}
+table{width:100%;border-collapse:collapse}td,th{padding:.4rem;border-bottom:1px solid #eadfc4;text-align:left}
+footer{padding:1rem;text-align:center;color:#7a6a52;font-size:.88rem}
+.quiz-q{background:#fffdf7;border:1px solid #e3d3ae;border-radius:1rem;padding:1rem;margin-bottom:1rem}
+.quiz-q label{font-weight:400}.quiz-q input{width:auto;margin-right:.5rem}
+@media(max-width:480px){header h1{font-size:1.5rem}.grid{grid-template-columns:1fr}}
